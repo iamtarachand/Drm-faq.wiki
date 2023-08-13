@@ -1,4 +1,4 @@
-This depends on the platforms you wish to cover.
+# This depends on the platforms you wish to cover.
 
 If you are targeting Microsoft platforms like PCs, Edge browser, Xbox game consoles, then you would need to use PlayReady DRM.
 
